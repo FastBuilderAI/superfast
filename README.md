@@ -11,7 +11,7 @@ The next frontier of AI isn't just about faster models; it's about **Enterprise 
 **Superfast** is the enterprise-grade evolution of the foundational `Superpowers` framework. We’ve combined world-class systematic methodology with a high-performance **FastMemory** engine to turn transient agent sessions into persistent institutional assets.
 
 - **Enterprise Data Integration**: Bridge the gap between coding agents and massive enterprise datalakes (Microsoft Fabric, AWS Glue, Databricks).
-- **Cognitive Scaling**: Navigate millions of lines of code and complex topologies through a structured **CBFDAE** logic layer.
+- **Cognitive Scaling**: Navigate millions of lines of code and complex topologies through a structured **Topology** logic layer.
 - **Systematic Rigor**: Inherit the strict TDD, Socratic brainstorming, and verifiable planning that made Superpowers great, now scaled for the Fortune 500.
 
 *Don't just build features; build a memory moat.*
@@ -20,14 +20,14 @@ The next frontier of AI isn't just about faster models; it's about **Enterprise 
 
 Superpowers is an incredible framework, but it operates on a critical assumption: that your codebase fits neatly into native AI context windows. That is only true for **80% of low-value, boilerplate codebases**. 
 
-The remaining **20% of high-value, enterprise codebases** are simply too massive and complex to rely on inherent AI memory. Standard agents lose context, hallucinate logic, and break down under scale. That's where **FastMemory** comes into play. It provides Superpowers with the required *nitro boost*—mapping large-scale code and content memory into our deterministic **CBFDAE** ontology, giving your agent perfect institutional wisdom in milliseconds.
+The remaining **20% of high-value, enterprise codebases** are simply too massive and complex to rely on inherent AI memory. Standard agents lose context, hallucinate logic, and break down under scale. That's where **FastMemory** comes into play. It provides Superpowers with the required *nitro boost*—mapping large-scale code and content memory into our deterministic **Topology** ontology, giving your agent perfect institutional wisdom in milliseconds.
 
 > [!TIP]
 > **Verified SOTA Engine**: Built directly on the native FastMemory engine, Superfast harnesses the identical graph architecture that recently achieved **[State-of-the-Art (SOTA) on 13 core benchmarks over on Hugging Face](https://huggingface.co/fastbuilderai/FastMemory)** (including FinanceBench, FRAMES, and GraphRAG-Bench). You are utilizing the most accurate multi-hop reasoning model natively inside your codebase.
 
 ## How it works
 
-It starts by establishing your Context Memory. Before any brainstorming or planning occurs, it instantly triggers the **FastMemory Build-Up Skill**, recursively mapping your enterprise repository into a deterministic CBFDAE graph. 
+It starts by establishing your Context Memory. Before any brainstorming or planning occurs, it instantly triggers the **FastMemory Build-Up Skill**, recursively mapping your enterprise repository into a deterministic Topology graph. 
 
 Once your agent's cognitive map is established, it steps back and asks you what you're really trying to do.  
 
@@ -111,7 +111,7 @@ Start a new session in your chosen platform and ask for something that should tr
 
 ## The Basic Workflow
 
-1. **fastmemory-build** - Activates instantly before anything starts. Scans the environment and binds the foundational CBFDAE memory context context for the agent to rely upon.
+1. **fastmemory-build** - Activates instantly before anything starts. Scans the environment and binds the foundational Topology memory context context for the agent to rely upon.
 2. **brainstorming** - Activates before writing code. Refines rough ideas through questions, explores alternatives, presents design in sections for validation. Saves design document.
 3. **using-git-worktrees** - Activates after design approval. Creates isolated workspace on new branch, runs project setup, verifies clean test baseline.
 4. **writing-plans** - Activates with approved design. Breaks work into bite-sized tasks (2-5 minutes each). Every task has exact file paths, complete code, verification steps.
@@ -151,7 +151,7 @@ Start a new session in your chosen platform and ask for something that should tr
 **Meta**
 - **writing-skills** - Create new skills following best practices (includes testing methodology)
 - **using-superfast** - Introduction to the skills system
-- **fastmemory** - Structured cognitive memory using CBFDAE ontology (Supported: v0.3.0+)
+- **fastmemory** - Structured cognitive memory using Topology ontology (Supported: v0.3.0+)
 
 ## Philosophy
 
